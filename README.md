@@ -1,1 +1,2 @@
 # boston_housing_regresion
+Este proyecto analiza el dataset `housing.csv`, que contiene información sobre precios de viviendas en Boston y sus características. El objetivo es aplicar técnicas de regresión y visualización de datos para entender los factores que influyen en el precio de las casas.
